@@ -9,13 +9,13 @@
     "author": "ht4w5x",
     "difficulty": "Tough",
     "seizureWarning": false,
-    "previewImage": "",
-    "syringeIcon": "",
+    "previewImage": "preview.png",
+    "syringeIcon": "syringe.png",
     "previewSong": "audio.ogg",
     "previewSongStartTime": 48,
     "previewSongDuration": 20,
-    "songNameHue": 0.54,
-    "songLabelGrayscale": false,
+    "songNameHue": 0.6980392156862745,
+    "songLabelGrayscale": true,
     "description": "https://www.youtube.com/watch?v=uZdnPgDaOpk",
     "tags": "1p, 稲葉曇, inabakumori, Yoyuyoku, vocaloid, nagiβ, カゼヒキβ",
     "separate2PLevelFilename": "",
@@ -30,12 +30,12 @@
       8
     ],
     "rankDescription": [
-      "Better call 911, now!",
-      "Ugh, you can do better",
-      "Not bad I guess...",
-      "We make a good team!",
-      "You are really good!",
-      "Wow! That's awesome!!"
+      "33+ mistakes",
+      "25~32 mistakes",
+      "17~24 mistakes",
+      "9~16 mistakes",
+      "1~8 mistakes",
+      "0 mistakes"
     ]
   },
   "rows": [
