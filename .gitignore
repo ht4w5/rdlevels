@@ -3,5 +3,6 @@
 !.rdignore
 !*/
 !*.rdlevel
+!hooks/pre-commit
 
 backup.rdlevel

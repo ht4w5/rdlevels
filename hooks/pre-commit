@@ -1,0 +1,53 @@
+#!/bin/sh
+# pre-commit: jq-format all staged .rdlevel files and re-stage them.
+#
+# Tracked in the repo at hooks/pre-commit. To activate in a fresh clone:
+#
+#     git config core.hooksPath hooks
+#
+# - Only touches files staged for commit (backup.rdlevel is gitignored, so
+#   it is never affected).
+# - Aborts the commit if any staged .rdlevel file is not valid JSON,
+#   leaving the index untouched.
+# - Re-stages each formatted file so the commit contains jq-formatted JSON.
+
+set -u
+
+if ! command -v jq >/dev/null 2>&1; then
+    echo "pre-commit: jq not found in PATH; install jq or fix PATH" >&2
+    exit 1
+fi
+
+list=$(mktemp) || exit 1
+trap 'rm -f "$list"' EXIT
+
+git diff --cached --name-only --diff-filter=ACM -- '*.rdlevel' > "$list" || exit 1
+[ -s "$list" ] || exit 0
+
+# Pass 1: validate every staged .rdlevel file before changing anything.
+status=0
+while IFS= read -r f; do
+    [ -f "$f" ] || continue
+    if ! jq empty < "$f" 2>/dev/null; then
+        echo "pre-commit: $f is not valid JSON; not committing" >&2
+        jq empty < "$f" 2>&1 | sed 's/^/  /' >&2
+        status=1
+    fi
+done < "$list"
+[ "$status" -eq 0 ] || exit "$status"
+
+# Pass 2: format in place and re-stage.
+while IFS= read -r f; do
+    [ -f "$f" ] || continue
+    tmp=$(mktemp) || exit 1
+    if jq . < "$f" > "$tmp"; then
+        cat "$tmp" > "$f"   # preserve file mode/permissions
+        git add -- "$f"
+        echo "pre-commit: jq-formatted $f"
+    else
+        rm -f "$tmp"
+        echo "pre-commit: failed to format $f" >&2
+        exit 1
+    fi
+    rm -f "$tmp"
+done < "$list"
