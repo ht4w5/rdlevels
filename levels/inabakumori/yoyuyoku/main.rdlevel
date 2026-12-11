@@ -1,0 +1,3682 @@
+{
+  "settings": {
+    "version": 68,
+    "artist": "稲葉曇",
+    "song": "余裕欲",
+    "specialArtistType": "None",
+    "artistPermission": "",
+    "artistLinks": "https://www.youtube.com/channel/UCNElM45JypxqAR73RoUQ10g",
+    "author": "ht4w5x",
+    "difficulty": "Tough",
+    "seizureWarning": false,
+    "previewImage": "",
+    "syringeIcon": "",
+    "previewSong": "audio.ogg",
+    "previewSongStartTime": 48,
+    "previewSongDuration": 20,
+    "songNameHue": 0.54,
+    "songLabelGrayscale": false,
+    "description": "https://www.youtube.com/watch?v=uZdnPgDaOpk",
+    "tags": "1p, 稲葉曇, inabakumori, Yoyuyoku, vocaloid, nagiβ, カゼヒキβ",
+    "separate2PLevelFilename": "",
+    "canBePlayedOn": "OnePlayerOnly",
+    "firstBeatBehavior": "RunEventsOnPrebar",
+    "multiplayerAppearance": "HorizontalStrips",
+    "levelVolume": 1,
+    "rankMaxMistakes": [
+      32,
+      24,
+      16,
+      8
+    ],
+    "rankDescription": [
+      "Better call 911, now!",
+      "Ugh, you can do better",
+      "Not bad I guess...",
+      "We make a good team!",
+      "You are really good!",
+      "Wow! That's awesome!!"
+    ]
+  },
+  "rows": [
+    {
+      "rooms": [
+        0
+      ],
+      "row": 0,
+      "rowType": "Classic",
+      "player": "P1",
+      "character": "None",
+      "pulseSound": "Shaker"
+    },
+    {
+      "rooms": [
+        0
+      ],
+      "row": 1,
+      "rowType": "Classic",
+      "player": "P1",
+      "character": "None",
+      "pulseSound": "Cowbell"
+    },
+    {
+      "rooms": [
+        0
+      ],
+      "row": 2,
+      "rowType": "Classic",
+      "player": "P1",
+      "character": "None",
+      "pulseSound": "Stick"
+    },
+    {
+      "rooms": [
+        0
+      ],
+      "row": 3,
+      "rowType": "Oneshot",
+      "player": "P1",
+      "character": "None",
+      "pulseSound": "Sidestick"
+    }
+  ],
+  "decorations": [],
+  "events": [
+    {
+      "bar": 1,
+      "y": 7,
+      "type": "PlaySong",
+      "song": {
+        "filename": "audio.ogg",
+        "offset": 422
+      },
+      "bpm": 179,
+      "loop": false
+    },
+    {
+      "bar": 1,
+      "beat": 1,
+      "y": 1,
+      "type": "SetRowXs",
+      "row": 1,
+      "pattern": "-x-x-x",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 1,
+      "beat": 1,
+      "y": 1,
+      "type": "SetCountingSound",
+      "row": 1,
+      "enabled": true,
+      "voiceSource": "BirdCount",
+      "volume": 100
+    },
+    {
+      "bar": 1,
+      "beat": 1,
+      "y": 0,
+      "type": "SetRowXs",
+      "row": 0,
+      "pattern": "xx----",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 1,
+      "beat": 1,
+      "y": 0,
+      "type": "SetCountingSound",
+      "row": 0,
+      "enabled": true,
+      "voiceSource": "JyiCountFast",
+      "volume": 100
+    },
+    {
+      "bar": 1,
+      "beat": 1,
+      "y": 0,
+      "type": "SetBeatSound",
+      "row": 0,
+      "sound": {
+        "filename": "Ride2"
+      }
+    },
+    {
+      "bar": 1,
+      "beat": 1,
+      "y": 7,
+      "type": "SetBackgroundColor",
+      "rooms": [
+        0
+      ],
+      "backgroundType": "Color",
+      "color": "B2B2B2FF",
+      "filter": "NearestNeighbor"
+    },
+    {
+      "bar": 1,
+      "beat": 1,
+      "y": 6,
+      "type": "TintRows",
+      "rooms": [
+        0
+      ],
+      "row": -1,
+      "border": "Outline",
+      "borderColor": "000000FF",
+      "tint": true,
+      "tintColor": "FFFFFFFF",
+      "opacity": 100,
+      "duration": 0,
+      "ease": "Linear",
+      "heart": "None",
+      "heartTransition": true
+    },
+    {
+      "bar": 1,
+      "beat": 1,
+      "y": 1,
+      "type": "AddClassicBeat",
+      "row": 1,
+      "tick": 2,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 1,
+      "beat": 1,
+      "y": 2,
+      "type": "HideRow",
+      "row": 2,
+      "show": "Hidden",
+      "transition": "Instant"
+    },
+    {
+      "bar": 1,
+      "beat": 1,
+      "y": 3,
+      "type": "HideRow",
+      "row": 3,
+      "show": "Hidden",
+      "transition": "Instant"
+    },
+    {
+      "bar": 1,
+      "beat": 2,
+      "y": 0,
+      "type": "AddFreeTimeBeat",
+      "row": 0,
+      "pulse": 2,
+      "hold": 0
+    },
+    {
+      "bar": 1,
+      "beat": 3.5,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 1,
+      "beat": 5,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 1,
+      "beat": 6.5,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 1,
+      "beat": 8,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 3,
+      "beat": 1,
+      "y": 1,
+      "type": "AddClassicBeat",
+      "row": 1,
+      "tick": 2,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 3,
+      "beat": 2,
+      "y": 0,
+      "type": "AddFreeTimeBeat",
+      "row": 0,
+      "pulse": 2,
+      "hold": 0
+    },
+    {
+      "bar": 3,
+      "beat": 3.5,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 3,
+      "beat": 5,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 3,
+      "beat": 6.5,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 3,
+      "beat": 8,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 4,
+      "beat": 1,
+      "y": 0,
+      "type": "SetBeatSound",
+      "row": 0,
+      "sound": {
+        "filename": "Shaker"
+      }
+    },
+    {
+      "bar": 4,
+      "beat": 1,
+      "y": 2,
+      "type": "HideRow",
+      "row": 2,
+      "show": "Visible",
+      "transition": "Full",
+      "shake": true
+    },
+    {
+      "bar": 4,
+      "beat": 5,
+      "y": 0,
+      "type": "SetRowXs",
+      "row": 0,
+      "pattern": "-x-x-x",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 5,
+      "beat": 1,
+      "y": 0,
+      "type": "SetCountingSound",
+      "row": 0,
+      "enabled": true,
+      "voiceSource": "ParrotCount",
+      "volume": 100
+    },
+    {
+      "bar": 5,
+      "beat": 1,
+      "y": 1,
+      "type": "AddClassicBeat",
+      "row": 1,
+      "tick": 2,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 5,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 5,
+      "beat": 2,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "-----x",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 5,
+      "beat": 2,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 5,
+      "beat": 6,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 6,
+      "beat": 1,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "----x-",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 6,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 6,
+      "beat": 2,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 6,
+      "beat": 5,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "-----x",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 6,
+      "beat": 6,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 7,
+      "beat": 1,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "------",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 7,
+      "beat": 1,
+      "y": 1,
+      "type": "AddClassicBeat",
+      "row": 1,
+      "tick": 2,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 7,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 7,
+      "beat": 4,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 7,
+      "beat": 6,
+      "y": 2,
+      "type": "SetCountingSound",
+      "row": 2,
+      "enabled": true,
+      "voiceSource": "JyiCountFast",
+      "volume": 100
+    },
+    {
+      "bar": 7,
+      "beat": 6,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 8,
+      "beat": 1,
+      "y": 2,
+      "type": "SetCountingSound",
+      "row": 2,
+      "enabled": false
+    },
+    {
+      "bar": 8,
+      "beat": 1,
+      "y": 3,
+      "type": "HideRow",
+      "row": 3,
+      "show": "Visible",
+      "transition": "Full",
+      "shake": true
+    },
+    {
+      "bar": 8,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 8,
+      "beat": 4,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 8,
+      "beat": 5,
+      "y": 3,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "SayReaDyGetSetGoNew",
+      "voiceSource": "Nurse",
+      "tick": 1,
+      "volume": 100
+    },
+    {
+      "bar": 8,
+      "beat": 6,
+      "y": 2,
+      "type": "SetCountingSound",
+      "row": 2,
+      "enabled": true,
+      "voiceSource": "JyiCountFast",
+      "volume": 100
+    },
+    {
+      "bar": 8,
+      "beat": 6,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 9,
+      "beat": 1,
+      "y": 0,
+      "type": "SetRowXs",
+      "row": 0,
+      "pattern": "xx----",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 9,
+      "beat": 1,
+      "y": 0,
+      "type": "SetCountingSound",
+      "row": 0,
+      "enabled": true,
+      "voiceSource": "JyiCountFast",
+      "volume": 100
+    },
+    {
+      "bar": 9,
+      "beat": 1,
+      "y": 0,
+      "type": "SetBeatSound",
+      "row": 0,
+      "sound": {
+        "filename": "Ride2"
+      }
+    },
+    {
+      "bar": 9,
+      "beat": 1,
+      "y": 2,
+      "type": "SetCountingSound",
+      "row": 2,
+      "enabled": false
+    },
+    {
+      "bar": 9,
+      "beat": 1,
+      "y": 4,
+      "type": "SetClapSounds",
+      "rowType": "Oneshot",
+      "p1Sound": {
+        "filename": "SnareHouseP2"
+      }
+    },
+    {
+      "bar": 9,
+      "beat": 1,
+      "y": 3,
+      "type": "AddOneshotBeat",
+      "row": 3,
+      "pulseType": "Wave",
+      "interval": 2,
+      "tick": 1,
+      "loops": 6
+    },
+    {
+      "bar": 9,
+      "beat": 1,
+      "y": 2,
+      "type": "HideRow",
+      "row": 2,
+      "show": "Hidden",
+      "transition": "Smooth",
+      "shake": true
+    },
+    {
+      "bar": 9,
+      "beat": 1,
+      "y": 1,
+      "type": "AddClassicBeat",
+      "row": 1,
+      "tick": 1,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 9,
+      "beat": 2,
+      "y": 0,
+      "type": "AddFreeTimeBeat",
+      "row": 0,
+      "pulse": 2,
+      "hold": 0
+    },
+    {
+      "bar": 9,
+      "beat": 3.5,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 9,
+      "beat": 5,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 9,
+      "beat": 6.5,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 9,
+      "beat": 8,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 10,
+      "beat": 1,
+      "y": 1,
+      "type": "AddClassicBeat",
+      "row": 1,
+      "tick": 1,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 10,
+      "beat": 6.5,
+      "y": 3,
+      "type": "AddOneshotBeat",
+      "row": 3,
+      "pulseType": "Triangle",
+      "tick": 1,
+      "subdivisions": 2,
+      "subdivSound": true
+    },
+    {
+      "bar": 10,
+      "beat": 6.5,
+      "y": 3,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "Count2",
+      "voiceSource": "Nurse",
+      "tick": 1,
+      "volume": 100
+    },
+    {
+      "bar": 11,
+      "beat": 1,
+      "y": 3,
+      "type": "AddOneshotBeat",
+      "row": 3,
+      "pulseType": "Wave",
+      "interval": 2,
+      "tick": 1,
+      "loops": 6
+    },
+    {
+      "bar": 11,
+      "beat": 1,
+      "y": 1,
+      "type": "AddClassicBeat",
+      "row": 1,
+      "tick": 1,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 11,
+      "beat": 2,
+      "y": 0,
+      "type": "AddFreeTimeBeat",
+      "row": 0,
+      "pulse": 2,
+      "hold": 0
+    },
+    {
+      "bar": 11,
+      "beat": 3.5,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 11,
+      "beat": 5,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 11,
+      "beat": 6.5,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 11,
+      "beat": 8,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 12,
+      "beat": 1,
+      "y": 1,
+      "type": "AddClassicBeat",
+      "row": 1,
+      "tick": 1,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 12,
+      "beat": 1,
+      "y": 2,
+      "type": "HideRow",
+      "row": 2,
+      "show": "Visible",
+      "transition": "Full",
+      "shake": true
+    },
+    {
+      "bar": 12,
+      "beat": 6.5,
+      "y": 3,
+      "type": "AddOneshotBeat",
+      "row": 3,
+      "pulseType": "Triangle",
+      "tick": 1,
+      "subdivisions": 2,
+      "subdivSound": true
+    },
+    {
+      "bar": 12,
+      "beat": 6.5,
+      "y": 3,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "Count2",
+      "voiceSource": "Nurse",
+      "tick": 1,
+      "volume": 100
+    },
+    {
+      "bar": 12,
+      "beat": 7,
+      "y": 0,
+      "type": "SetBeatSound",
+      "row": 0,
+      "sound": {
+        "filename": "Shaker"
+      }
+    },
+    {
+      "bar": 12,
+      "beat": 7,
+      "y": 0,
+      "type": "SetRowXs",
+      "row": 0,
+      "pattern": "-x-x-x",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 12,
+      "beat": 8,
+      "y": 0,
+      "type": "SetCountingSound",
+      "row": 0,
+      "enabled": true,
+      "voiceSource": "ParrotCount",
+      "volume": 100
+    },
+    {
+      "bar": 12,
+      "beat": 8,
+      "y": 3,
+      "type": "HideRow",
+      "row": 3,
+      "show": "Hidden",
+      "transition": "Smooth",
+      "shake": true
+    },
+    {
+      "bar": 13,
+      "beat": 1,
+      "y": 1,
+      "type": "AddClassicBeat",
+      "row": 1,
+      "tick": 2,
+      "hold": 1,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 13,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 13,
+      "beat": 2,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 13,
+      "beat": 6,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 14,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 14,
+      "beat": 2,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 14,
+      "beat": 6,
+      "y": 1,
+      "type": "SetRowXs",
+      "row": 1,
+      "pattern": "------",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 14,
+      "beat": 6,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 14,
+      "beat": 8,
+      "y": 1,
+      "type": "SetCountingSound",
+      "row": 1,
+      "enabled": false
+    },
+    {
+      "bar": 15,
+      "beat": 1,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "-----x",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 15,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 15,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 15,
+      "beat": 1,
+      "y": 1,
+      "type": "AddClassicBeat",
+      "row": 1,
+      "tick": 2,
+      "swing": 1,
+      "hold": 0
+    },
+    {
+      "bar": 15,
+      "beat": 4,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "-x-x--",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 15,
+      "beat": 5,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 16,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 16,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 16,
+      "beat": 5,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 17,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 17,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 17,
+      "beat": 1,
+      "y": 1,
+      "type": "AddClassicBeat",
+      "row": 1,
+      "tick": 2,
+      "swing": 1,
+      "hold": 0
+    },
+    {
+      "bar": 17,
+      "beat": 4,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "---x-x",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 17,
+      "beat": 4,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 17,
+      "beat": 7,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "-x-x--",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 18,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 18,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 18,
+      "beat": 1,
+      "y": 3,
+      "type": "HideRow",
+      "row": 3,
+      "show": "Visible",
+      "transition": "Full",
+      "shake": true
+    },
+    {
+      "bar": 18,
+      "beat": 4,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "---x-x",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 18,
+      "beat": 4,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 18,
+      "beat": 5,
+      "y": 3,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "SayReaDyGetSetGoNew",
+      "voiceSource": "Nurse",
+      "tick": 1,
+      "volume": 100
+    },
+    {
+      "bar": 18,
+      "beat": 5,
+      "y": 1,
+      "type": "HideRow",
+      "row": 1,
+      "show": "Hidden",
+      "transition": "Smooth",
+      "shake": true
+    },
+    {
+      "bar": 18,
+      "beat": 7,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "-x-x-x",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 18,
+      "beat": 8,
+      "y": 2,
+      "type": "SetCountingSound",
+      "row": 2,
+      "enabled": true,
+      "voiceSource": "BirdCount",
+      "volume": 100
+    },
+    {
+      "bar": 19,
+      "beat": 1,
+      "y": 3,
+      "type": "AddOneshotBeat",
+      "row": 3,
+      "pulseType": "Wave",
+      "interval": 2,
+      "tick": 1,
+      "loops": 13
+    },
+    {
+      "bar": 19,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "hold": 1,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 19,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 19,
+      "beat": 5,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 19,
+      "beat": 8,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "-x--x-",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 19,
+      "beat": 8,
+      "y": 2,
+      "type": "SetCountingSound",
+      "row": 2,
+      "enabled": true,
+      "voiceSource": "JyiCountFast",
+      "volume": 100
+    },
+    {
+      "bar": 20,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "hold": 1,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 20,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 20,
+      "beat": 4,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "------",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 20,
+      "beat": 4,
+      "y": 2,
+      "type": "SetCountingSound",
+      "row": 2,
+      "enabled": false
+    },
+    {
+      "bar": 20,
+      "beat": 5,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 21,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 0.5,
+      "hold": 0.5,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 21,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 1,
+      "swing": 0.5,
+      "hold": 0
+    },
+    {
+      "bar": 21,
+      "beat": 5,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 0.5,
+      "hold": 0.5,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 22,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 1,
+      "swing": 0.5,
+      "hold": 0
+    },
+    {
+      "bar": 22,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 0.5,
+      "hold": 0.5,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 22,
+      "beat": 5,
+      "y": 3,
+      "type": "AddOneshotBeat",
+      "row": 3,
+      "pulseType": "Triangle",
+      "tick": 2,
+      "subdivisions": 4,
+      "subdivSound": true
+    },
+    {
+      "bar": 22,
+      "beat": 5,
+      "y": 3,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "Count4",
+      "voiceSource": "Nurse",
+      "tick": 1,
+      "volume": 100
+    },
+    {
+      "bar": 22,
+      "beat": 7,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "-x-x-x",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 23,
+      "beat": 1,
+      "y": 2,
+      "type": "SetCountingSound",
+      "row": 2,
+      "enabled": true,
+      "voiceSource": "BirdCount",
+      "volume": 100
+    },
+    {
+      "bar": 23,
+      "beat": 1,
+      "y": 3,
+      "type": "AddOneshotBeat",
+      "row": 3,
+      "pulseType": "Wave",
+      "interval": 2,
+      "tick": 1,
+      "loops": 13
+    },
+    {
+      "bar": 23,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "hold": 1,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 23,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 23,
+      "beat": 5,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 23,
+      "beat": 8,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "-x--x-",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 24,
+      "beat": 1,
+      "y": 2,
+      "type": "SetCountingSound",
+      "row": 2,
+      "enabled": true,
+      "voiceSource": "JyiCountFast",
+      "volume": 100
+    },
+    {
+      "bar": 24,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "hold": 1,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 24,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 24,
+      "beat": 4,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "------",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 24,
+      "beat": 5,
+      "y": 2,
+      "type": "SetCountingSound",
+      "row": 2,
+      "enabled": false
+    },
+    {
+      "bar": 24,
+      "beat": 5,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 25,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 0.5,
+      "hold": 0.5,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 25,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 1,
+      "swing": 0.5,
+      "hold": 0
+    },
+    {
+      "bar": 25,
+      "beat": 5,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 0.5,
+      "hold": 0.5,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 25,
+      "beat": 7,
+      "y": 2,
+      "type": "HideRow",
+      "row": 2,
+      "show": "Hidden",
+      "transition": "Smooth",
+      "shake": true
+    },
+    {
+      "bar": 26,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 0.5,
+      "hold": 0.5,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 26,
+      "beat": 4.5,
+      "y": 0,
+      "type": "HideRow",
+      "row": 0,
+      "show": "Hidden",
+      "transition": "Smooth",
+      "shake": true
+    },
+    {
+      "bar": 26,
+      "beat": 5,
+      "y": 3,
+      "type": "AddOneshotBeat",
+      "row": 3,
+      "pulseType": "Triangle",
+      "tick": 2,
+      "subdivisions": 4,
+      "subdivSound": true
+    },
+    {
+      "bar": 26,
+      "beat": 5,
+      "y": 3,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "Count4",
+      "voiceSource": "Nurse",
+      "tick": 1,
+      "volume": 100
+    },
+    {
+      "bar": 26,
+      "beat": 6,
+      "y": 3,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "JustSayRea",
+      "voiceSource": "Nurse",
+      "tick": 0.5,
+      "volume": 100
+    },
+    {
+      "bar": 26,
+      "beat": 6.5,
+      "y": 2,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "JustSayDy",
+      "voiceSource": "Nurse",
+      "tick": 0.5,
+      "volume": 100
+    },
+    {
+      "bar": 26,
+      "beat": 7,
+      "y": 4,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "JustSayRea",
+      "voiceSource": "Nurse",
+      "tick": 0.5,
+      "volume": 100
+    },
+    {
+      "bar": 26,
+      "beat": 7.5,
+      "y": 3,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "JustSayDy",
+      "voiceSource": "Nurse",
+      "tick": 0.5,
+      "volume": 100
+    },
+    {
+      "bar": 26,
+      "beat": 8,
+      "y": 2,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "JustSayGet",
+      "voiceSource": "Nurse",
+      "tick": 0.5,
+      "volume": 100
+    },
+    {
+      "bar": 26,
+      "beat": 8.5,
+      "y": 4,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "JustSaySet",
+      "voiceSource": "Nurse",
+      "tick": 0.5,
+      "volume": 100
+    },
+    {
+      "bar": 27,
+      "beat": 1,
+      "y": 5,
+      "type": "SetClapSounds",
+      "rowType": "Oneshot",
+      "p1Sound": {
+        "filename": "ClapHit"
+      }
+    },
+    {
+      "bar": 27,
+      "beat": 1,
+      "y": 3,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "JustSayGo",
+      "voiceSource": "Nurse",
+      "tick": 0.5,
+      "volume": 100
+    },
+    {
+      "bar": 27,
+      "beat": 1,
+      "y": 3,
+      "type": "AddOneshotBeat",
+      "row": 3,
+      "pulseType": "Wave",
+      "interval": 1,
+      "tick": 0.5,
+      "loops": 31
+    },
+    {
+      "bar": 27,
+      "beat": 1.5,
+      "y": 3,
+      "type": "PlaySound",
+      "sound": {
+        "filename": "RefereeHigh"
+      },
+      "customSoundType": "CueSound"
+    },
+    {
+      "bar": 27,
+      "beat": 2.5,
+      "y": 3,
+      "type": "PlaySound",
+      "sound": {
+        "filename": "RefereeHigh"
+      },
+      "customSoundType": "CueSound"
+    },
+    {
+      "bar": 27,
+      "beat": 3.5,
+      "y": 3,
+      "type": "PlaySound",
+      "sound": {
+        "filename": "RefereeHigh"
+      },
+      "customSoundType": "CueSound"
+    },
+    {
+      "bar": 27,
+      "beat": 4.5,
+      "y": 3,
+      "type": "PlaySound",
+      "sound": {
+        "filename": "RefereeHigh"
+      },
+      "customSoundType": "CueSound"
+    },
+    {
+      "bar": 28,
+      "beat": 1,
+      "y": 2,
+      "type": "HideRow",
+      "row": 2,
+      "show": "Visible",
+      "transition": "Full",
+      "shake": true
+    },
+    {
+      "bar": 28,
+      "beat": 8,
+      "y": 2,
+      "type": "SetCountingSound",
+      "row": 2,
+      "enabled": true,
+      "voiceSource": "JyiCountFast",
+      "volume": 100
+    },
+    {
+      "bar": 29,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 29,
+      "beat": 5,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 30,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 30,
+      "beat": 1,
+      "y": 0,
+      "type": "HideRow",
+      "row": 0,
+      "show": "Visible",
+      "transition": "Full",
+      "shake": true
+    },
+    {
+      "bar": 30,
+      "beat": 1,
+      "y": 1,
+      "type": "HideRow",
+      "row": 1,
+      "show": "Visible",
+      "transition": "Full",
+      "shake": true
+    },
+    {
+      "bar": 30,
+      "beat": 4,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "-x-x--",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 30,
+      "beat": 5,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 30,
+      "beat": 8,
+      "y": 2,
+      "type": "SetCountingSound",
+      "row": 2,
+      "enabled": false
+    },
+    {
+      "bar": 30,
+      "beat": 8,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "-x----",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 30,
+      "beat": 8,
+      "y": 1,
+      "type": "SetCountingSound",
+      "row": 1,
+      "enabled": true,
+      "voiceSource": "BirdCount",
+      "volume": 100
+    },
+    {
+      "bar": 30,
+      "beat": 8.5,
+      "y": 3,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "JustSayStop",
+      "voiceSource": "Nurse",
+      "tick": 1,
+      "volume": 100
+    },
+    {
+      "bar": 30,
+      "beat": 8.5,
+      "y": 3,
+      "type": "HideRow",
+      "row": 3,
+      "show": "Hidden",
+      "transition": "Smooth",
+      "shake": true
+    },
+    {
+      "bar": 31,
+      "beat": 1,
+      "y": 1,
+      "type": "SetRowXs",
+      "row": 1,
+      "pattern": "-x-x-x",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 31,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 31,
+      "beat": 1,
+      "y": 1,
+      "type": "AddClassicBeat",
+      "row": 1,
+      "tick": 2,
+      "hold": 1,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 31,
+      "beat": 1.5,
+      "y": 4,
+      "type": "SetClapSounds",
+      "rowType": "Oneshot",
+      "p1Sound": {
+        "filename": "SnareHouseP2"
+      }
+    },
+    {
+      "bar": 31,
+      "beat": 2,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 31,
+      "beat": 5,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "------",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 31,
+      "beat": 6,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 32,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 32,
+      "beat": 2,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 32,
+      "beat": 6,
+      "y": 1,
+      "type": "SetRowXs",
+      "row": 1,
+      "pattern": "------",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 32,
+      "beat": 6,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 32,
+      "beat": 8,
+      "y": 1,
+      "type": "SetCountingSound",
+      "row": 1,
+      "enabled": false
+    },
+    {
+      "bar": 33,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "hold": 1,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 33,
+      "beat": 1,
+      "y": 1,
+      "type": "AddClassicBeat",
+      "row": 1,
+      "tick": 2,
+      "swing": 1,
+      "hold": 0
+    },
+    {
+      "bar": 33,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 1,
+      "swing": 0.5,
+      "hold": 0
+    },
+    {
+      "bar": 33,
+      "beat": 7,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "----xx",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 34,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "hold": 1,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 34,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 1,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 34,
+      "beat": 7,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "------",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 35,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 35,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 1,
+      "swing": 0.5,
+      "hold": 0
+    },
+    {
+      "bar": 35,
+      "beat": 1,
+      "y": 1,
+      "type": "AddClassicBeat",
+      "row": 1,
+      "tick": 2,
+      "swing": 1,
+      "hold": 0
+    },
+    {
+      "bar": 36,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 36,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 1,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 36,
+      "beat": 7,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "---x-x",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 37,
+      "beat": 1,
+      "y": 1,
+      "type": "AddClassicBeat",
+      "row": 1,
+      "tick": 2,
+      "swing": 1,
+      "hold": 0
+    },
+    {
+      "bar": 37,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 37,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 37,
+      "beat": 4,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "-x-x-x",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 37,
+      "beat": 4,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 37,
+      "beat": 7,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "-x-x--",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 38,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 38,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 38,
+      "beat": 4,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "-x---x",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 38,
+      "beat": 4,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 38,
+      "beat": 7,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "-x-x--",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 39,
+      "beat": 1,
+      "y": 1,
+      "type": "AddClassicBeat",
+      "row": 1,
+      "tick": 2,
+      "swing": 1,
+      "hold": 0
+    },
+    {
+      "bar": 39,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 39,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 39,
+      "beat": 4,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "---x-x",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 39,
+      "beat": 4,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 39,
+      "beat": 7,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "---x--",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 40,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 40,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 40,
+      "beat": 1,
+      "y": 3,
+      "type": "HideRow",
+      "row": 3,
+      "show": "Visible",
+      "transition": "Full",
+      "shake": true
+    },
+    {
+      "bar": 40,
+      "beat": 4,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "---x-x",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 40,
+      "beat": 4,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 40,
+      "beat": 5,
+      "y": 3,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "SayReaDyGetSetGoNew",
+      "voiceSource": "Nurse",
+      "tick": 1,
+      "volume": 100
+    },
+    {
+      "bar": 40,
+      "beat": 5,
+      "y": 1,
+      "type": "HideRow",
+      "row": 1,
+      "show": "Hidden",
+      "transition": "Smooth",
+      "shake": true
+    },
+    {
+      "bar": 40,
+      "beat": 7,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "-x-x-x",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 40,
+      "beat": 8,
+      "y": 2,
+      "type": "SetCountingSound",
+      "row": 2,
+      "enabled": true,
+      "voiceSource": "BirdCount",
+      "volume": 100
+    },
+    {
+      "bar": 41,
+      "beat": 1,
+      "y": 3,
+      "type": "AddOneshotBeat",
+      "row": 3,
+      "pulseType": "Wave",
+      "interval": 2,
+      "tick": 1,
+      "loops": 13
+    },
+    {
+      "bar": 41,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "hold": 1,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 41,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 41,
+      "beat": 5,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 41,
+      "beat": 8,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "-x--x-",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 41,
+      "beat": 8,
+      "y": 2,
+      "type": "SetCountingSound",
+      "row": 2,
+      "enabled": true,
+      "voiceSource": "JyiCountFast",
+      "volume": 100
+    },
+    {
+      "bar": 42,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "hold": 1,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 42,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 42,
+      "beat": 4,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "------",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 42,
+      "beat": 4,
+      "y": 2,
+      "type": "SetCountingSound",
+      "row": 2,
+      "enabled": false
+    },
+    {
+      "bar": 42,
+      "beat": 5,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 43,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 0.5,
+      "hold": 0.5,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 43,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 1,
+      "swing": 0.5,
+      "hold": 0
+    },
+    {
+      "bar": 43,
+      "beat": 5,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 0.5,
+      "hold": 0.5,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 43,
+      "beat": 8,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 1,
+      "swing": 0.5,
+      "hold": 0
+    },
+    {
+      "bar": 44,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 0.5,
+      "hold": 0.5,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 44,
+      "beat": 5,
+      "y": 3,
+      "type": "AddOneshotBeat",
+      "row": 3,
+      "pulseType": "Triangle",
+      "tick": 2,
+      "subdivisions": 4,
+      "subdivSound": true
+    },
+    {
+      "bar": 44,
+      "beat": 5,
+      "y": 3,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "Count4",
+      "voiceSource": "Nurse",
+      "tick": 1,
+      "volume": 100
+    },
+    {
+      "bar": 44,
+      "beat": 6,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "-x-x-x",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 44,
+      "beat": 8,
+      "y": 2,
+      "type": "SetCountingSound",
+      "row": 2,
+      "enabled": true,
+      "voiceSource": "BirdCount",
+      "volume": 100
+    },
+    {
+      "bar": 45,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "hold": 1,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 45,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 45,
+      "beat": 1,
+      "y": 3,
+      "type": "AddOneshotBeat",
+      "row": 3,
+      "pulseType": "Wave",
+      "interval": 2,
+      "tick": 1,
+      "loops": 13
+    },
+    {
+      "bar": 45,
+      "beat": 5,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 45,
+      "beat": 8,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "-x--x-",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 45,
+      "beat": 8,
+      "y": 2,
+      "type": "SetCountingSound",
+      "row": 2,
+      "enabled": true,
+      "voiceSource": "JyiCountFast",
+      "volume": 100
+    },
+    {
+      "bar": 46,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "hold": 1,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 46,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 46,
+      "beat": 4,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "------",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 46,
+      "beat": 4,
+      "y": 2,
+      "type": "SetCountingSound",
+      "row": 2,
+      "enabled": false
+    },
+    {
+      "bar": 46,
+      "beat": 5,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 47,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 0.5,
+      "hold": 0.5,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 47,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 1,
+      "swing": 0.5,
+      "hold": 0
+    },
+    {
+      "bar": 47,
+      "beat": 5,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 0.5,
+      "hold": 0.5,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 47,
+      "beat": 8,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 1,
+      "swing": 0.5,
+      "hold": 0
+    },
+    {
+      "bar": 48,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 0.5,
+      "hold": 0.5,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 48,
+      "beat": 5,
+      "y": 3,
+      "type": "AddOneshotBeat",
+      "row": 3,
+      "pulseType": "Triangle",
+      "tick": 2,
+      "subdivisions": 4,
+      "subdivSound": true
+    },
+    {
+      "bar": 48,
+      "beat": 5,
+      "y": 3,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "Count4",
+      "voiceSource": "Nurse",
+      "tick": 1,
+      "volume": 100
+    },
+    {
+      "bar": 48,
+      "beat": 6,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "-x-x-x",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 48,
+      "beat": 8,
+      "y": 2,
+      "type": "SetCountingSound",
+      "row": 2,
+      "enabled": true,
+      "voiceSource": "BirdCount",
+      "volume": 100
+    },
+    {
+      "bar": 49,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "hold": 1,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 49,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 49,
+      "beat": 1,
+      "y": 3,
+      "type": "AddOneshotBeat",
+      "row": 3,
+      "pulseType": "Wave",
+      "interval": 2,
+      "tick": 1,
+      "loops": 13
+    },
+    {
+      "bar": 49,
+      "beat": 5,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 49,
+      "beat": 8,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "-x--x-",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 49,
+      "beat": 8,
+      "y": 2,
+      "type": "SetCountingSound",
+      "row": 2,
+      "enabled": true,
+      "voiceSource": "JyiCountFast",
+      "volume": 100
+    },
+    {
+      "bar": 50,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "hold": 1,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 50,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 50,
+      "beat": 4,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "------",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 50,
+      "beat": 4,
+      "y": 2,
+      "type": "SetCountingSound",
+      "row": 2,
+      "enabled": false
+    },
+    {
+      "bar": 50,
+      "beat": 5,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 51,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 0.5,
+      "hold": 0.5,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 51,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 1,
+      "swing": 0.5,
+      "hold": 0
+    },
+    {
+      "bar": 51,
+      "beat": 5,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 0.5,
+      "hold": 0.5,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 51,
+      "beat": 8,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 1,
+      "swing": 0.5,
+      "hold": 0
+    },
+    {
+      "bar": 52,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 0.5,
+      "hold": 0.5,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 52,
+      "beat": 5,
+      "y": 3,
+      "type": "AddOneshotBeat",
+      "row": 3,
+      "pulseType": "Triangle",
+      "tick": 2,
+      "subdivisions": 4,
+      "subdivSound": true
+    },
+    {
+      "bar": 52,
+      "beat": 6,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "-x-x-x",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 52,
+      "beat": 8,
+      "y": 2,
+      "type": "SetCountingSound",
+      "row": 2,
+      "enabled": true,
+      "voiceSource": "BirdCount",
+      "volume": 100
+    },
+    {
+      "bar": 53,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "hold": 1,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 53,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 53,
+      "beat": 1,
+      "y": 3,
+      "type": "AddOneshotBeat",
+      "row": 3,
+      "pulseType": "Wave",
+      "interval": 2,
+      "tick": 1,
+      "loops": 11
+    },
+    {
+      "bar": 53,
+      "beat": 5,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 53,
+      "beat": 8,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "-x--x-",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 53,
+      "beat": 8,
+      "y": 2,
+      "type": "SetCountingSound",
+      "row": 2,
+      "enabled": true,
+      "voiceSource": "JyiCountFast",
+      "volume": 100
+    },
+    {
+      "bar": 54,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 1,
+      "hold": 1,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 54,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 54,
+      "beat": 4,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "------",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 54,
+      "beat": 4,
+      "y": 2,
+      "type": "SetCountingSound",
+      "row": 2,
+      "enabled": false
+    },
+    {
+      "bar": 54,
+      "beat": 5,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 55,
+      "beat": 1,
+      "y": 0,
+      "type": "AddClassicBeat",
+      "row": 0,
+      "tick": 0.5,
+      "hold": 0.5,
+      "setXs": "NoChange"
+    },
+    {
+      "bar": 55,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 1,
+      "swing": 0.5,
+      "hold": 0
+    },
+    {
+      "bar": 55,
+      "beat": 4.5,
+      "y": 0,
+      "type": "SetRowXs",
+      "row": 0,
+      "pattern": "xx----",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 55,
+      "beat": 7,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "x-----",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 55,
+      "beat": 8,
+      "y": 3,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "JustSayAndStop",
+      "voiceSource": "Nurse",
+      "tick": 1,
+      "volume": 100
+    },
+    {
+      "bar": 56,
+      "beat": 5,
+      "y": 2,
+      "type": "SetCountingSound",
+      "row": 2,
+      "enabled": true,
+      "voiceSource": "JyiCountFast",
+      "volume": 100
+    },
+    {
+      "bar": 56,
+      "beat": 6,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 0.5,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 56,
+      "beat": 8,
+      "y": 3,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "JustSaySet",
+      "voiceSource": "Nurse",
+      "tick": 1,
+      "volume": 100
+    },
+    {
+      "bar": 57,
+      "beat": 1,
+      "y": 2,
+      "type": "SetCountingSound",
+      "row": 2,
+      "enabled": true,
+      "voiceSource": "BirdCount",
+      "volume": 100
+    },
+    {
+      "bar": 57,
+      "beat": 1,
+      "y": 0,
+      "type": "SetCountingSound",
+      "row": 0,
+      "enabled": true,
+      "voiceSource": "JyiCountFast",
+      "volume": 100
+    },
+    {
+      "bar": 57,
+      "beat": 1,
+      "y": 0,
+      "type": "SetBeatSound",
+      "row": 0,
+      "sound": {
+        "filename": "Ride2"
+      }
+    },
+    {
+      "bar": 57,
+      "beat": 1,
+      "y": 2,
+      "type": "SetRowXs",
+      "row": 2,
+      "pattern": "-x-x-x",
+      "syncoBeat": -1
+    },
+    {
+      "bar": 57,
+      "beat": 1,
+      "y": 3,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "JustSayGo",
+      "voiceSource": "Nurse",
+      "tick": 1,
+      "volume": 100
+    },
+    {
+      "bar": 57,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 2,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 57,
+      "beat": 1,
+      "y": 3,
+      "type": "AddOneshotBeat",
+      "row": 3,
+      "pulseType": "Wave",
+      "interval": 2,
+      "tick": 1,
+      "loops": 6
+    },
+    {
+      "bar": 57,
+      "beat": 2,
+      "y": 0,
+      "type": "AddFreeTimeBeat",
+      "row": 0,
+      "pulse": 2,
+      "hold": 0
+    },
+    {
+      "bar": 57,
+      "beat": 3.5,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 57,
+      "beat": 5,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 57,
+      "beat": 6.5,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 57,
+      "beat": 8,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 58,
+      "beat": 6.5,
+      "y": 3,
+      "type": "AddOneshotBeat",
+      "row": 3,
+      "pulseType": "Triangle",
+      "tick": 1,
+      "subdivisions": 2,
+      "subdivSound": true
+    },
+    {
+      "bar": 58,
+      "beat": 6.5,
+      "y": 3,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "Count2",
+      "voiceSource": "Nurse",
+      "tick": 1,
+      "volume": 100
+    },
+    {
+      "bar": 59,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 2,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 59,
+      "beat": 1,
+      "y": 3,
+      "type": "AddOneshotBeat",
+      "row": 3,
+      "pulseType": "Wave",
+      "interval": 2,
+      "tick": 1,
+      "loops": 6
+    },
+    {
+      "bar": 59,
+      "beat": 2,
+      "y": 0,
+      "type": "AddFreeTimeBeat",
+      "row": 0,
+      "pulse": 2,
+      "hold": 0
+    },
+    {
+      "bar": 59,
+      "beat": 3.5,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 59,
+      "beat": 5,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 59,
+      "beat": 6.5,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 59,
+      "beat": 8,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 60,
+      "beat": 6.5,
+      "y": 3,
+      "type": "AddOneshotBeat",
+      "row": 3,
+      "pulseType": "Triangle",
+      "tick": 1,
+      "subdivisions": 2,
+      "subdivSound": true
+    },
+    {
+      "bar": 60,
+      "beat": 6.5,
+      "y": 3,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "Count2",
+      "voiceSource": "Nurse",
+      "tick": 1,
+      "volume": 100
+    },
+    {
+      "bar": 60,
+      "beat": 8,
+      "y": 3,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "JustSayStop",
+      "voiceSource": "Nurse",
+      "tick": 1,
+      "volume": 100
+    },
+    {
+      "bar": 60,
+      "beat": 8,
+      "y": 3,
+      "type": "HideRow",
+      "row": 3,
+      "show": "Hidden",
+      "transition": "Smooth",
+      "shake": true
+    },
+    {
+      "bar": 61,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 2,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 61,
+      "beat": 2,
+      "y": 0,
+      "type": "AddFreeTimeBeat",
+      "row": 0,
+      "pulse": 2,
+      "hold": 0
+    },
+    {
+      "bar": 61,
+      "beat": 3.5,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 61,
+      "beat": 5,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 61,
+      "beat": 6.5,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 61,
+      "beat": 8,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 63,
+      "beat": 1,
+      "y": 2,
+      "type": "AddClassicBeat",
+      "row": 2,
+      "tick": 2,
+      "swing": 0,
+      "hold": 0
+    },
+    {
+      "bar": 63,
+      "beat": 2,
+      "y": 0,
+      "type": "AddFreeTimeBeat",
+      "row": 0,
+      "pulse": 2,
+      "hold": 0
+    },
+    {
+      "bar": 63,
+      "beat": 3.5,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 63,
+      "beat": 5,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 63,
+      "beat": 5,
+      "y": 3,
+      "type": "HideRow",
+      "row": 3,
+      "show": "Visible",
+      "transition": "Full",
+      "shake": true
+    },
+    {
+      "bar": 63,
+      "beat": 6.5,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 63,
+      "beat": 8,
+      "y": 0,
+      "type": "PulseFreeTimeBeat",
+      "row": 0,
+      "action": "Increment",
+      "hold": 0
+    },
+    {
+      "bar": 63,
+      "beat": 8,
+      "y": 0,
+      "type": "HideRow",
+      "row": 0,
+      "show": "Hidden",
+      "transition": "Smooth",
+      "shake": true
+    },
+    {
+      "bar": 64,
+      "beat": 2.5,
+      "y": 4,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "SayReaDyGetSetGoNew",
+      "voiceSource": "Nurse",
+      "tick": 0.5,
+      "volume": 100
+    },
+    {
+      "bar": 64,
+      "beat": 4.5,
+      "y": 3,
+      "type": "AddOneshotBeat",
+      "row": 3,
+      "pulseType": "Wave",
+      "interval": 1,
+      "tick": 0.5,
+      "loops": 3
+    },
+    {
+      "bar": 64,
+      "beat": 5,
+      "y": 3,
+      "type": "PlaySound",
+      "sound": {
+        "filename": "RefereeHigh"
+      },
+      "customSoundType": "CueSound"
+    },
+    {
+      "bar": 64,
+      "beat": 5,
+      "y": 2,
+      "type": "HideRow",
+      "row": 2,
+      "show": "Hidden",
+      "transition": "Smooth",
+      "shake": true
+    },
+    {
+      "bar": 64,
+      "beat": 6,
+      "y": 3,
+      "type": "PlaySound",
+      "sound": {
+        "filename": "RefereeHigh"
+      },
+      "customSoundType": "CueSound"
+    },
+    {
+      "bar": 64,
+      "beat": 7,
+      "y": 3,
+      "type": "PlaySound",
+      "sound": {
+        "filename": "RefereeHigh"
+      },
+      "customSoundType": "CueSound"
+    },
+    {
+      "bar": 64,
+      "beat": 8,
+      "y": 3,
+      "type": "PlaySound",
+      "sound": {
+        "filename": "RefereeHigh"
+      },
+      "customSoundType": "CueSound"
+    },
+    {
+      "bar": 64,
+      "beat": 8,
+      "y": 4,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "JustSayStop",
+      "voiceSource": "Nurse",
+      "tick": 0.5,
+      "volume": 100
+    },
+    {
+      "bar": 64,
+      "beat": 8,
+      "y": 3,
+      "type": "HideRow",
+      "row": 3,
+      "show": "Hidden",
+      "transition": "Smooth",
+      "shake": true
+    },
+    {
+      "bar": 65,
+      "beat": 5,
+      "y": 0,
+      "type": "FinishLevel"
+    },
+    {
+      "bar": 65,
+      "beat": 5,
+      "y": 1,
+      "type": "FinishLevel"
+    },
+    {
+      "bar": 65,
+      "beat": 5,
+      "y": 2,
+      "type": "FinishLevel"
+    }
+  ],
+  "conditionals": [],
+  "bookmarks": [],
+  "colorPalette": [
+    "000000ff",
+    "ffffffff",
+    "7f7f7fff",
+    "c3c3c3ff",
+    "880015ff",
+    "b97a57ff",
+    "ff0000ff",
+    "ffaec9ff",
+    "ff7f27ff",
+    "ffc90eff",
+    "fff200ff",
+    "efe4b0ff",
+    "22b14cff",
+    "b5e61dff",
+    "00a2e8ff",
+    "99d9eaff",
+    "3f48ccff",
+    "7092beff",
+    "a349a4ff",
+    "c8bfe7ff",
+    "00000000"
+  ]
+}
