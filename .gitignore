@@ -1,0 +1,6 @@
+*
+!.gitignore
+!*/
+!*.rdlevel
+
+backup.rdlevel
