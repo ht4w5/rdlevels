@@ -33,7 +33,7 @@ list=$(mktemp) || exit 1
 tmpdir=$(mktemp -d) || exit 1
 trap 'rm -rf "$list" "$tmpdir"' EXIT
 
-git diff --cached --name-only --diff-filter=ACM -- '*.rdlevel' > "$list" || exit 1
+git diff --cached --name-only --diff-filter=ACMR -- '*.rdlevel' > "$list" || exit 1
 [ -s "$list" ] || exit 0
 
 # Pass 1: sanitize and validate every staged .rdlevel file before changing
