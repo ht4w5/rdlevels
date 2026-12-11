@@ -5,10 +5,13 @@
 #
 #     git config core.hooksPath hooks
 #
+# The level editor writes trailing commas, which jq rejects, so each file is
+# sanitized first via hooks/sanitize-json.py (string-aware) and then jq-formatted.
+#
 # - Only touches files staged for commit (backup.rdlevel is gitignored, so
 #   it is never affected).
-# - Aborts the commit if any staged .rdlevel file is not valid JSON,
-#   leaving the index untouched.
+# - Aborts the commit if any staged .rdlevel file is still invalid JSON after
+#   sanitizing, leaving the index untouched.
 # - Re-stages each formatted file so the commit contains jq-formatted JSON.
 
 set -u
@@ -17,37 +20,59 @@ if ! command -v jq >/dev/null 2>&1; then
     echo "pre-commit: jq not found in PATH; install jq or fix PATH" >&2
     exit 1
 fi
+if ! command -v python3 >/dev/null 2>&1; then
+    echo "pre-commit: python3 not found in PATH; install python3 or fix PATH" >&2
+    exit 1
+fi
+
+hookdir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd) || exit 1
+sanitizer=$hookdir/sanitize-json.py
+[ -f "$sanitizer" ] || { echo "pre-commit: missing $sanitizer" >&2; exit 1; }
 
 list=$(mktemp) || exit 1
-trap 'rm -f "$list"' EXIT
+tmpdir=$(mktemp -d) || exit 1
+trap 'rm -rf "$list" "$tmpdir"' EXIT
 
 git diff --cached --name-only --diff-filter=ACM -- '*.rdlevel' > "$list" || exit 1
 [ -s "$list" ] || exit 0
 
-# Pass 1: validate every staged .rdlevel file before changing anything.
+# Pass 1: sanitize and validate every staged .rdlevel file before changing
+# anything. Sanitized output goes to $tmpdir/<n> (line numbers are preserved,
+# since sanitizing only deletes comma characters).
 status=0
+n=0
 while IFS= read -r f; do
     [ -f "$f" ] || continue
-    if ! jq empty < "$f" 2>/dev/null; then
-        echo "pre-commit: $f is not valid JSON; not committing" >&2
-        jq empty < "$f" 2>&1 | sed 's/^/  /' >&2
+    n=$((n + 1))
+    out=$tmpdir/$n
+    removed=$tmpdir/$n.removed
+    if ! python3 "$sanitizer" < "$f" > "$out" 2> "$removed"; then
+        echo "pre-commit: failed to sanitize $f" >&2
+        sed 's/^/  /' "$removed" >&2
+        status=1
+        continue
+    fi
+    if ! jq empty < "$out" 2> "$tmpdir/$n.err"; then
+        echo "pre-commit: $f is not valid JSON (after stripping $(cat "$removed") trailing comma(s)); not committing" >&2
+        sed 's/^/  /' "$tmpdir/$n.err" >&2
         status=1
     fi
 done < "$list"
 [ "$status" -eq 0 ] || exit "$status"
 
-# Pass 2: format in place and re-stage.
+# Pass 2: format in place and re-stage. Reset the counter so $tmpdir/<n>
+# lines up with the sanitized files written in pass 1.
+n=0
 while IFS= read -r f; do
     [ -f "$f" ] || continue
-    tmp=$(mktemp) || exit 1
-    if jq . < "$f" > "$tmp"; then
-        cat "$tmp" > "$f"   # preserve file mode/permissions
+    n=$((n + 1))
+    out=$tmpdir/$n
+    if jq . < "$out" > "$tmpdir/$n.fmt"; then
+        cat "$tmpdir/$n.fmt" > "$f"   # preserve file mode/permissions
         git add -- "$f"
         echo "pre-commit: jq-formatted $f"
     else
-        rm -f "$tmp"
         echo "pre-commit: failed to format $f" >&2
         exit 1
     fi
-    rm -f "$tmp"
 done < "$list"
