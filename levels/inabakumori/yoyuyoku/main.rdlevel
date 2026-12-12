@@ -14,7 +14,7 @@
     "previewSong": "audio.ogg",
     "previewSongStartTime": 48,
     "previewSongDuration": 20,
-    "songNameHue": 0.6980392156862745,
+    "songNameHue": 0.6980392,
     "songLabelGrayscale": true,
     "description": "https://www.youtube.com/watch?v=uZdnPgDaOpk",
     "tags": "1p, 稲葉曇, inabakumori, Yoyuyoku, vocaloid, nagiβ, カゼヒキβ",
@@ -2513,8 +2513,8 @@
       "setXs": "NoChange"
     },
     {
-      "bar": 43,
-      "beat": 8,
+      "bar": 44,
+      "beat": 1,
       "y": 2,
       "type": "AddClassicBeat",
       "row": 2,
@@ -2558,7 +2558,7 @@
     },
     {
       "bar": 44,
-      "beat": 6,
+      "beat": 7,
       "y": 2,
       "type": "SetRowXs",
       "row": 2,
@@ -2713,8 +2713,8 @@
       "setXs": "NoChange"
     },
     {
-      "bar": 47,
-      "beat": 8,
+      "bar": 48,
+      "beat": 1,
       "y": 2,
       "type": "AddClassicBeat",
       "row": 2,
@@ -2758,7 +2758,7 @@
     },
     {
       "bar": 48,
-      "beat": 6,
+      "beat": 7,
       "y": 2,
       "type": "SetRowXs",
       "row": 2,
@@ -2913,8 +2913,8 @@
       "setXs": "NoChange"
     },
     {
-      "bar": 51,
-      "beat": 8,
+      "bar": 52,
+      "beat": 1,
       "y": 2,
       "type": "AddClassicBeat",
       "row": 2,
@@ -2945,7 +2945,7 @@
     },
     {
       "bar": 52,
-      "beat": 6,
+      "beat": 7,
       "y": 2,
       "type": "SetRowXs",
       "row": 2,
@@ -3540,13 +3540,78 @@
     },
     {
       "bar": 64,
-      "beat": 2.5,
+      "beat": 1.5,
       "y": 4,
       "type": "SayReadyGetSetGo",
       "rooms": [
         4
       ],
-      "phraseToSay": "SayReaDyGetSetGoNew",
+      "phraseToSay": "JustSayRea",
+      "voiceSource": "Nurse",
+      "tick": 0.5,
+      "volume": 100
+    },
+    {
+      "bar": 64,
+      "beat": 2,
+      "y": 3,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "JustSayDy",
+      "voiceSource": "Nurse",
+      "tick": 0.5,
+      "volume": 100
+    },
+    {
+      "bar": 64,
+      "beat": 2.5,
+      "y": 5,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "JustSayRea",
+      "voiceSource": "Nurse",
+      "tick": 0.5,
+      "volume": 100
+    },
+    {
+      "bar": 64,
+      "beat": 3,
+      "y": 4,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "JustSayDy",
+      "voiceSource": "Nurse",
+      "tick": 0.5,
+      "volume": 100
+    },
+    {
+      "bar": 64,
+      "beat": 3.5,
+      "y": 3,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "JustSayGet",
+      "voiceSource": "Nurse",
+      "tick": 0.5,
+      "volume": 100
+    },
+    {
+      "bar": 64,
+      "beat": 4,
+      "y": 5,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "JustSaySet",
       "voiceSource": "Nurse",
       "tick": 0.5,
       "volume": 100
@@ -3561,6 +3626,19 @@
       "interval": 1,
       "tick": 0.5,
       "loops": 3
+    },
+    {
+      "bar": 64,
+      "beat": 4.5,
+      "y": 4,
+      "type": "SayReadyGetSetGo",
+      "rooms": [
+        4
+      ],
+      "phraseToSay": "JustSayGo",
+      "voiceSource": "Nurse",
+      "tick": 0.5,
+      "volume": 100
     },
     {
       "bar": 64,
